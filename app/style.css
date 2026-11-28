@@ -105,6 +105,11 @@ h1 { font-size: 26px; margin: 4px 0 6px; letter-spacing: -0.5px; }
 }
 .card:hover { border-color: var(--accent); }
 
+/* The card's rows are <p>s: their browser default 1em margins stack with
+   the flex gap and leave uneven 20-40px holes between rows, so reset them
+   and let the gap do the spacing. */
+.card p { margin: 0; }
+
 .thumb {
   display: flex;
   align-items: center;
